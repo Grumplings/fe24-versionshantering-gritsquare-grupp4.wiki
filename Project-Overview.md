@@ -1,7 +1,7 @@
 # Project Overview
 
 ## Group:
-* Younes Rahomoussa | Html, js, css, & firebase
+* Younes Raho Moussa | Html, js, css, & firebase
 * My Roslund | Group leader, html, js, css & wiki
 * Rabia Mehboob | Html & css
 
