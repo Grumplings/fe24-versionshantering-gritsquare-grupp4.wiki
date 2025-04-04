@@ -10,3 +10,4 @@
 * [Search Bar](https://github.com/Grumplings/fe24-versionshantering-gritsquare-grupp4/pull/12) - [Linn](https://github.com/munchkin870411)
 * [Bouncy Button](https://github.com/Grumplings/fe24-versionshantering-gritsquare-grupp4/pull/13) - [Ali](https://github.com/AliIsmailat)
 * [Sub-zero Temperature Button](https://github.com/Grumplings/fe24-versionshantering-gritsquare-grupp4/pull/13) - [Ali](https://github.com/AliIsmailat)
+* [Random Number Quote Buttom](https://github.com/Grumplings/fe24-versionshantering-gritsquare-grupp4/pull/20) - [Alrik](https://github.com/Timearchitect)
